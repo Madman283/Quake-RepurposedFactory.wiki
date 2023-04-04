@@ -28,3 +28,8 @@ Fiend
 Shambler
 
 ![image](https://user-images.githubusercontent.com/93745722/229880584-b8c1c1b3-f35e-498b-b458-2fd8c7358698.png)
+
+Chthon
+
+![image](https://user-images.githubusercontent.com/93745722/229881429-8349c417-e9db-4da3-b106-9fffbc468226.png)
+
