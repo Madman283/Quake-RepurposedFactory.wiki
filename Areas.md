@@ -46,6 +46,8 @@ Have few enemies and use vents to get around the area.
 
 _Where the finished weapons are stored after construction._
 
+Locked until key is found in Locker room
+
 Ranged and melee enemies, the area will have long corridors and seem like a small maze.
 
 ### Shipment Room
