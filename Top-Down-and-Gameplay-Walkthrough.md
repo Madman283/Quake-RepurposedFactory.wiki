@@ -6,7 +6,7 @@ This is the first iteration of my Quake map. The first image here shows the over
 ![Topdown_Single_Quake](https://user-images.githubusercontent.com/93745722/231262801-6357c78b-87ef-4de1-95a1-6ba3ba2c8dbd.png)
 
 
-## In Depth Walkthrough
+## Walkthrough
 
 ### Office
 
