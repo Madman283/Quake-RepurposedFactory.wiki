@@ -3,7 +3,9 @@ This is the first iteration of my Quake map. The first image here shows the over
 
 ## Map Layout
 
-![Topdown_Single_Quake](https://user-images.githubusercontent.com/93745722/231262801-6357c78b-87ef-4de1-95a1-6ba3ba2c8dbd.png)
+![Topdown_Single_Quake2](https://user-images.githubusercontent.com/93745722/231271948-98c71572-3afc-41ee-8d81-f40954f275a4.png)
+
+
 
 
 ## Walkthrough
